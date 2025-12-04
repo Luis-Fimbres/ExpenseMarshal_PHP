@@ -1,0 +1,540 @@
+/*---------------ENTRANCE PAGE------------------------------------*/
+/*---------------ENTRANCE PAGE------------------------------------*/
+/*-----------ENTRANCE PAGE: Header--------------------------------*/
+@media (max-width: 700px){
+    section#header header{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    section#header header > div nav{
+        display: none;
+    }
+    section#header header div#hamburger a{
+        border: none;
+    }
+    section#header header div#hamburger a:hover{
+        border: none;
+    }
+    section#header header div#header_left{
+        display: flex;
+        justify-content: center;
+    }
+    section#header header div#header_left div img{
+        margin-right: 0px;
+    }
+    section#header header > div img{
+        border: none;
+        margin: 0px 15px 0px 15px;
+        padding: 0px 0px 0px 0px;
+    }
+    section#header header div#header_right > a{
+        display: none;
+    }
+    section#header header div#header_right{
+        justify-content: right;
+    }
+    section#header header div#header_right div div{
+        margin-left: 0px;
+    }
+    section#header header div#hamburger{
+        display: inline;
+        display: flex;
+        align-items: center;
+        margin-left: 0px;
+    }
+    section#header header div#hamburger svg{
+        fill: var(--secundary);
+        background-color: var(--main);
+        width: 34px;
+        padding: 0px 0px 0px 0px;
+        margin: 0px 0px 0px 15px;
+    }
+    section#header header div#hamburger svg:hover{
+        cursor: pointer;
+        fill: var(--thrid);
+    }
+    section#header header div#header_right a.log-in_sign-up{
+        display: inline;
+    }
+    section#header > div#index_drop-down{
+        margin: 10px 10px 10px 12px;
+        text-align: center;
+    }
+    section#header > div#index_drop-down li{
+        margin-bottom: 10px;
+    }
+    section#header > div#index_drop-down a{
+        text-decoration: none;
+        color: var(--secundary);
+        font-size: 1.4rem;
+    }
+    section#header > div#index_drop-down a:hover{
+        text-decoration: underline;
+    }
+}
+
+@media (min-width: 701px){
+    section#header > div#index_drop-down{
+        position: fixed;
+        top: -100vh;
+    }
+}
+
+/*-----------ENTRANCE PAGE: Hero--------------------------------*/
+@media (min-width: 1830px){
+    section#hero{
+        display: flex;
+        flex-direction: column;
+        padding: 2rem;
+        width: 1720.087px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    section#hero div:first-child p{
+        font-size: 5.5rem;
+    }
+    section#hero div.buttons{
+        gap: 20px;
+    }
+    section#hero div.buttons button{
+        font-size: 2.5rem;
+        padding: 1rem 1rem 1rem 1rem;
+    }
+}
+@media (max-width: 650px){
+    section#hero{
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+    }
+    section#hero div:first-child p{
+        font-size: 1.7rem;
+        margin-right: 5rem;
+    }
+    section#hero div:first-child p br{
+        display: none;
+    }
+    section#hero div.buttons{
+        gap: 10px;
+    }
+    section#hero div.buttons button{
+        font-size: 1.2rem;
+        padding: 8px 8px 8px 8px;
+    }
+}
+@media (max-width: 415px){
+    section#hero{
+        text-align: center;
+        align-items: center;
+    }
+    section#hero div:first-child p{
+        margin-right: 0px;
+    }
+}
+
+/*-----------ENTRANCE PAGE: Services--------------------------------*/
+@media (max-width: 1194px){
+    section#services div#services{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    section#services div#services > div{
+        width: auto;
+        padding: 0px 20px 0 20px;
+    }
+    section#services div#services > div:nth-child(1){
+        grid-column: 1;
+    }
+    section#services div#services > div:nth-child(2){
+        grid-column: 2;
+    }
+    section#services div#services > div:nth-child(3){
+        grid-column: 3;
+    }
+}
+@media (max-width: 930px){
+    section#services div#services{
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+    section#services div#services > div{
+        width: 325px;
+    }
+    section#services div#services > div:nth-child(3){
+        grid-column: 1 / span 2;
+    }
+}
+@media (max-width: 800px){
+    section#services div#services > div{
+        width: auto;
+    }
+    section#services div#services > div:nth-child(3){
+        width: 325px;
+    }
+}
+@media (max-width: 650px){
+    section#services div#services{
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    section#services div#services > div:nth-child(1){
+        grid-column: 1;
+        width: auto;
+    }
+    section#services div#services > div:nth-child(2){
+        grid-column: 1;
+        width: auto;
+    }
+    section#services div#services > div:nth-child(3){
+        grid-column: 1;
+        width: auto;
+    }
+}
+@media (max-width: 415px){
+    section#services > div:first-child{
+        font-size: 2rem;
+    }
+    section#services div#services > div{
+        width: auto;
+    }
+    section#services div#services > div:nth-child(1){
+        width: auto;
+    }
+    section#services div#services > div:nth-child(2){
+        width: auto;
+    }
+    section#services div#services > div:nth-child(3){
+        width: auto;
+    }
+}
+
+
+/*-----------ENTRANCE PAGE: Cost--------------------------------*/
+@media (min-width: 1830px){
+    section#cost{
+        width: 1783.330px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    section#cost div div#cost_text h3{
+        font-size: 3.5rem;
+    }
+    section#cost div div#cost_text p{
+        font-size: 2.8rem;
+    }
+}
+@media (max-width: 930px){
+    section#cost > div{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    section#cost div div#cost_free{
+        margin-top: 20px;
+    }
+    section#cost div div#cost_text h3{
+        font-size: 1.9rem;
+    }
+    section#cost div div#cost_text p{
+        font-size: 1.5rem;
+    }
+}
+@media (max-width: 570px){
+    section#cost > div{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    section#cost div div#cost_text h3{
+        font-size: 1.7rem;
+    }
+    section#cost div div#cost_text p{
+        font-size: 1.2rem;
+    }
+    section#cost div div#cost_free{
+        width: auto;
+        margin: 0px 0px 0px 0px;
+    }
+    section#cost div div#cost_free h3{
+        font-size: 7.85vw;
+        padding: 0px 0px 1.6vw 0px;
+    }
+    section#cost div div#cost_free p:first-child{
+        font-size: 2.80357vw;
+    }
+    section#cost div div#cost_free p:nth-child(3){
+        font-size: 4.205355vw;
+    }
+    section#cost div div#cost_free ul > li{
+        font-size: 3.924998vw;
+        margin-bottom: 1.4vw;
+        text-wrap: wrap;
+    }
+    section#cost div div#cost_free button{
+        font-size: 4.205355vw;
+        margin-top: 2.4vw;
+    }
+    section#cost div div#cost_free ul, section#cost div div#cost_free p:nth-child(3){
+        padding: 1.4vw 1.4vw 0px 1.4vw;
+    }
+    section#cost div div#cost_free ul > li > img{
+        padding: 0px 1vw 0 1vw;
+        width: 4.205355vw;
+    }
+}
+@media (max-width: 415px){
+    section#cost > p{
+        font-size: 2rem;
+    }
+}
+
+
+
+/*---------------LOG-IN PAGE------------------------------------*/
+/*---------------LOG-IN PAGE------------------------------------*/
+/*-----------LOG-IN PAGE: Log-in--------------------------------*/
+@media (min-width: 1830px){
+    section#log-in, section#sign-up{
+        width: 98%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+@media (max-width: 930px){
+    section#log-in div{
+        flex-direction: column;
+        place-items: center;
+    }
+    section#log-in > div > div#log-in_picture{
+        display: none;
+    }
+}
+@media (max-width: 650px){
+    section#log-in > div div#error{
+        padding: 1vw;
+        border-radius: 1.2vw;
+        font-size: 2.8vw;
+        width: 60vw;
+    }
+    section#log-in > div div#log-in_form_div div img{
+        width: 70vw;
+        margin-bottom: 2vw;
+    }
+    section#log-in > div div#log-in_form_div form#log-in_form fieldset label{
+        font-size: 4vw;
+    }
+    section#log-in > div div#log-in_form_div form#log-in_form fieldset button{
+        font-size: 3vw;
+        padding-left: 4.8vw;
+        padding-right: 4.8vw;
+    }
+    section#log-in > div div#log-in_form_div form#log-in_form fieldset input{
+        height: 5vw;
+        padding: 1vw 1.5vw 1vw 1.5vw;
+        font-size: 3vw;
+        margin-bottom: 2vw;
+        width: 62vw;
+    }
+    section#log-in > div div#log-in_form_div > div#d_account{
+        width: 100%;
+        margin-top: 2vw;
+        font-size: 3vw;
+        text-align: center;
+    }
+}
+
+
+
+/*---------------SIGN-UP PAGE------------------------------------*/
+/*---------------SIGN-UP PAGE------------------------------------*/
+/*-----------SIGN-UP PAGE: Sign-up--------------------------------*/
+@media (max-width: 930px){
+    section#sign-up div{
+        flex-direction: column;
+        place-items: center;
+    }
+    section#sign-up > div > div#sign-up_picture{
+        display: none;
+    }
+}
+@media (max-width: 650px){
+    section#sign-up > div div#error{
+        padding: 1vw;
+        border-radius: 1.2vw;
+        font-size: 2.8vw;
+        width: 60vw;
+    }
+    section#sign-up > div div#sign-up_form_div div img{
+        width: 70vw;
+        margin-bottom: 2vw;
+    }
+    section#sign-up > div div#sign-up_form_div form#sign-up_form fieldset label{
+        font-size: 4vw;
+    }
+    section#sign-up > div div#sign-up_form_div form#sign-up_form fieldset button{
+        font-size: 3vw;
+        padding-left: 4.8vw;
+        padding-right: 4.8vw;
+    }
+    section#sign-up > div div#sign-up_form_div form#sign-up_form fieldset input{
+        height: 5vw;
+        padding: 1vw 1.5vw 1vw 1.5vw;
+        font-size: 3vw;
+        margin-bottom: 2vw;
+        width: 62vw;
+    }
+    section#sign-up > div div#sign-up_form_div div form#sign-up_form div{
+        width: 62vw;
+        margin-bottom: 2vw;
+        font-size: 3vw;
+    }
+    section#sign-up > div div#sign-up_form_div > div#d_account{
+        width: 100%;
+        margin-top: 2vw;
+        font-size: 3vw;
+        text-align: center;
+    }
+}
+
+
+/*---------------DASHBOARD PAGE------------------------------------*/
+/*---------------DASHBOARD PAGE------------------------------------*/
+/*---------------DASHBOARD PAGE------------------------------------*/
+@media (min-width: 1600px){
+    div#d_main > div#dashboard_content > section{
+        max-width: 1490px;
+    }
+}
+@media (max-width: 954px){
+    section#balance_summary div#view_buttons{
+        float: none;
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        margin-top: 15px;
+    }
+    section#balance_summary div#title1 h1{
+        margin-top: 10px;
+    }
+}
+@media (max-width: 800px){
+    section#expenses div#chart_div{
+        flex-direction: column;
+        gap: 15px;
+    }
+    section#balance_summary div#widgets{
+        gap: 10px;
+    }
+}
+@media (max-width: 700px){
+    div#d_main div#side_bar{
+        display: none;
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        place-content: center;
+    }
+    div#d_main div#side_space{
+        display: none;
+    }
+    div#d_main div#side_bar > a{
+        width: 80%;
+    }
+    div#d_main div#side_bar > a >  button{
+        width: 100%;
+        place-items: inherit;
+        padding: 15px 0px 15px 0px;
+    }
+    div#d_main div#side_bar > a >  button#btn_logout{
+        border-bottom: none;
+    }
+    div#d_main div#side_bar > a >  button div{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin: 0px 10px 0 10px;
+        gap: 30px;
+    }
+    div#d_main div#side_bar > a >  button div svg{
+        margin: 0px 0px 0px 0px;
+    }
+    div#d_main div#side_bar > a >  button div p{
+        font-size: 1.2rem;
+    }
+    section#balance_summary div#dashboard_top{
+        display: inline;
+    }
+    section#balance_summary div#dashboard_top h1{
+        font-weight: 800;
+        font-size: 3.5rem;
+    }
+    section#balance_summary div#view_buttons{
+        margin-top: 5px;
+        margin-bottom: 20px;
+    }
+}
+@media (max-height: 460px){
+    div#d_main div#side_bar{
+        place-content: initial;
+    }
+}
+@media (max-width: 600px){
+    section#balance_summary div#widgets{
+        flex-direction: column;
+        place-items: center;
+    }
+}
+/*---------------DASHBOARD Transactions------------------------------------*/
+@media (max-width: 550px){
+    section#Transactions > div > div {
+        display: block;
+        text-align: center;
+    }
+    section#Transactions > div > div > div.dateT{
+        display: flex;
+        place-items: center;
+        width: 100%;
+        justify-content: center;
+    }
+    section#Transactions > div > div > p:nth-child(2){
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+@media (max-width: 550px){
+    section#recent_transactions > div#r_transactions > div{
+        display: block;
+        text-align: center;
+    }
+    section#recent_transactions > div#r_transactions > div > div.dateT{
+        display: flex;
+        place-items: center;
+        width: 100%;
+        justify-content: center;
+    }
+    section#recent_transactions > div#r_transactions > div > p:nth-child(2){
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
+
+
+/*----------------MINIMUM WIDTH: 350px---------------*/
+@media (max-width: 350px){
+    main{
+        display: none;
+    }
+    div#size_error{
+        display: flex;
+        flex-direction: column;
+        background: black;
+        color: var(--secundary);
+        height: 100%;
+        min-height: 100vh;
+        width: 100%;
+    }
+    div#size_error > p, div#size_error > h2{
+        margin: 10px;
+    }
+}
+
